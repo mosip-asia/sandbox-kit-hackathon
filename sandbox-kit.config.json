@@ -23,6 +23,7 @@
     ]
   },
   "access": {
+    "private_probe_ip": "10.0.1.79",
     "personal_vpn_expiry_hours": 720
   },
   "network": {
